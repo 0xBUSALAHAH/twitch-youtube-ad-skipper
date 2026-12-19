@@ -1,0 +1,22 @@
+[
+  { "id": 1, "priority": 1, "action": { "type": "block" },
+    "condition": { "urlFilter": "doubleclick.net", "resourceTypes": ["script","xmlhttprequest","image","media"] } },
+  { "id": 2, "priority": 1, "action": { "type": "block" },
+    "condition": { "urlFilter": "googleadservices.com", "resourceTypes": ["script","xmlhttprequest","image"] } },
+  { "id": 3, "priority": 1, "action": { "type": "block" },
+    "condition": { "urlFilter": "adservice.google", "resourceTypes": ["script","xmlhttprequest"] } },
+  { "id": 4, "priority": 1, "action": { "type": "block" },
+    "condition": { "urlFilter": "pagead2.googlesyndication.com", "resourceTypes": ["script","xmlhttprequest","image"] } },
+  { "id": 5, "priority": 1, "action": { "type": "block" },
+    "condition": { "urlFilter": "ads.youtube.com", "resourceTypes": ["script","xmlhttprequest"] } },
+  { "id": 6, "priority": 1, "action": { "type": "block" },
+    "condition": { "urlFilter": "s0.2mdn.net", "resourceTypes": ["script","xmlhttprequest","image","media"] } },
+  { "id": 7, "priority": 1, "action": { "type": "block" },
+    "condition": { "urlFilter": "amazon-adsystem.com", "resourceTypes": ["script","xmlhttprequest","image"] } },
+  { "id": 8, "priority": 1, "action": { "type": "block" },
+    "condition": { "urlFilter": "scorecardresearch.com", "resourceTypes": ["script","xmlhttprequest","image"] } },
+  { "id": 9, "priority": 1, "action": { "type": "block" },
+    "condition": { "urlFilter": "ads.stickyadstv.com", "resourceTypes": ["script","xmlhttprequest"] } },
+  { "id": 10, "priority": 1, "action": { "type": "block" },
+    "condition": { "urlFilter": "pubads.g.doubleclick.net", "resourceTypes": ["script","xmlhttprequest"] } }
+]

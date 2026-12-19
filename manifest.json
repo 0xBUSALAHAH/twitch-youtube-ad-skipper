@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "0xBusalahah AdBlock — تويتش ويوتيوب",
+  "version": "3.1",
+  "description": "حظر إعلانات يوتيوب وتويتش مع واجهة تحكم احترافية — حقوق 0xBusalahah.",
+  "icons": {
+    "128": "icon128.png"
+  },
+  "permissions": ["declarativeNetRequest", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "declarative_net_request": {
+    "rule_resources": [
+      { "id": "ads", "enabled": false, "path": "rules.json" }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["youtube.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["*://*.twitch.tv/*"],
+      "js": ["twitch.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["*://*.twitch.tv/*"],
+      "js": ["twitch-page.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ],
+  "action": {
+    "default_title": "0xBusalahah AdBlock",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "128": "icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

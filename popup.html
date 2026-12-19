@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Twitch & YouTube Ad Skipper — 0xBusalahah</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <img class="logo-img" src="icon128.png" alt="Logo" />
+        <div>
+          <h1 id="app-title">تخطي إعلانات تويتش ويوتيوب</h1>
+          <span class="subtitle" dir="ltr">0xBusalahah</span>
+        </div>
+      </div>
+      <label class="switch" id="main-switch-label" title="تشغيل / إيقاف حظر الإعلانات">
+        <input type="checkbox" id="toggle-enabled" />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <div class="status-pill paused" id="status-pill">
+      <span class="dot"></span>
+      <span id="status-text">حظر الإعلانات متوقف</span>
+      <span class="version">v3.1</span>
+    </div>
+
+    <section class="controls">
+      <div class="control-row">
+        <span id="label-tw-adblock">تخطي وكتم إعلانات تويتش</span>
+        <label class="mini-switch">
+          <input type="checkbox" id="toggle-tw-adblock" />
+          <span class="mini-slider"></span>
+        </label>
+      </div>
+      <div class="control-row">
+        <span id="label-yt-skip">تخطي إعلانات يوتيوب تلقائيًا</span>
+        <label class="mini-switch">
+          <input type="checkbox" id="toggle-yt-skip" />
+          <span class="mini-slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <section class="social-card">
+      <div class="snap-center">
+        <span class="tag snap-tag">SNAPCHAT</span>
+        <a id="snap-link" class="qr-card" href="https://www.snapchat.com/add/K8-5O" target="_blank" rel="noopener" title="اضغط لفتح السناب">
+          <div id="snap-qr" class="qr-frame"></div>
+          <span class="snap-user" dir="ltr" id="snap-handle">K8-5O</span>
+        </a>
+      </div>
+
+      <div class="discord-box">
+        <div class="discord-meta">
+          <span class="tag dc-tag">DISCORD</span>
+          <strong dir="ltr" id="discord-user">a_.l</strong>
+        </div>
+        <div class="discord-actions">
+          <button id="copy-discord" class="btn-copy" type="button">نسخ اليوزر</button>
+          <a id="discord-open" class="btn-link" href="https://discord.com/app" target="_blank" rel="noopener">فتح ديسكورد ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span id="footer-rights">جميع الحقوق محفوظة © <strong dir="ltr">0xBusalahah</strong></span>
+    </footer>
+  </div>
+
+  <script src="qr.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
